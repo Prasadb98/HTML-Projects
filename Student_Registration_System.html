@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration Form</h1>
+    </header>
+    <hr>
+    <nav>
+        <a href="#Personal Information">Personal Information</a> | <a href="#Contact information">Contact information</a> |
+        <a href="#Academic Information">Academic Information</a>  | <a href="Guardian Details"> Guardian Details</a> | <a href="#Declaration">Declaration</a> |
+        <a href="#Skills"></a>kills</a>
+        <hr>
+    </nav>
+    <section id="Personal Information">
+
+        <!-- Personal Information-->
+        <form>
+            <fieldset>
+                <legend><H2>1.Personal Information</H2></legend>
+                <label>First name:</label>
+                <input type="text" placeholder="Enter Your first Name" required>
+                <br><br>
+                <label>Middle name:</label>
+                <input type="text" placeholder="Enter Your Middle Name" required>
+                <br><br>
+                <label>Last name:</label>
+                <input type="text" placeholder="Enter Your Last Name" required>
+                <br><br>
+                <label>Date Of Birth:</label>
+                <input type="date" placeholder="Select DOB" required>
+                <br><br>
+                <label>Gender:</label>
+               <label for="101">
+        <input type="radio"values="Gender"name="Male" id="101">Male
+        </label>
+        <label for="102">
+        <input type="radio"values="Gender"name="female" id="102">Female
+        </label>
+        <label for="103">
+        <input type="radio"values="Gender"name="Other" id="103">Other
+        </label>
+        <br><br>
+        <label>Blood Group:</label>
+        <select>
+            <option value="">
+                        -- Select Blood Group --
+                    </option>
+                    <option value="A+">A+</option>
+                     <option value="A-">A-</option>
+                      <option value="B+">B+</option>
+                       <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                         <option value="AB-">AB-</option>
+                          <option value="O+">O+</option>
+        </select>
+            </fieldset>
+
+            <!--Contact Information-->
+            </section>
+            <section id="Contact information">
+            <fieldset> <legend><h2>2.Contact Information</h2></legend>
+            <label for="email">
+                Email id :
+            </label>
+           <input type="text" placeholder="example@gmail.com">
+           <br><br>
+           <label for="mobile">
+                Mobile No. :
+            </label>
+           <input type="tel" placeholder="Enter Mobile Number">
+           <br><br>
+           <label for="mobile">
+                Alternate Mobile NO.:
+            </label>
+           <input type="tel" placeholder="Alternate Mobile No.">
+           <br><br>
+           <label for="address">
+                Address :
+           </label>
+           <br>
+           <textarea id="address" rows="5" cols="10" placeholder="Enter Your Complete Address"></textarea>
+           <br>
+           <label for="city">
+            City:
+           </label>
+           <input type="text" placeholder="Enter City">
+           <br><br>
+           <label for="State">
+            State:
+           </label>
+           <input type="text" placeholder="Enter State">
+           <br><br>
+           <label for="pincode">
+            Pincode:
+           </label>
+           <input type="tel" placeholder="Enter Pincode">
+           <br><br>
+        </fieldset>
+        </section>
+
+        <!--Academic Information-->
+        <section id="Academic Information">
+        <fieldset><legend><h2>3.Acadamic Information</h2></legend>
+            <label for="college name">
+                College Name:
+            </label>
+            <input type="text" placeholder="Enter College Name">
+            <br><br>
+            <label for="university">
+                University:
+            </label>
+            <input type="text" placeholder="Enter University Name">
+            <br><br>
+    
+        <label>Couses :</label>
+        <select>
+            <option value="">
+                        -- Select Courses --
+                    </option>
+                    <option value="ENTC">Electronics & Telecommunication</option>
+                    <option value="Computer">Computer Engineering</option>
+                    <option value="IT">Information Technology</option>
+                    <option value="Mechanical">Mechanical Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+        </select>
+        <br><br>
+        <label>Acadamic Year</label>
+        <select>
+            <option value="">
+                        -- Acadamic Year--
+                    </option>
+                    <option value="first">First Year </option>
+                    <option value="Second">Second Year</option>
+                    <option value="Third">Third Year</option>
+                    <option value="fourth">Fourth Year</option>
+        </select>
+        <br><br>
+        <label for="Roll no.">
+            Roll no.:
+        </label>
+        <input type="text" placeholder="Enter Roll no.">
+        <br><br>
+        <label for="PRN no.">
+            PRN no.:
+        </label>
+        <input type="text" placeholder="Enter PRN no.">
+        <br><br>
+        <label for="Previvous year Percentage">
+             Previous Year Percentage:
+        </label>
+        <input type="text" placeholder="Enter Pervious Percentage">
+        </fieldset>
+        </section>
+        <section id="Guardian Details">
+        <fieldset><legend><h2>4. Parent / Guardian Details</h2></legend>
+        <label for="Fathers name">
+            Fathers Name:
+        </label>
+        <input type="text" placeholder="Enter Fathers Name">
+        <br><br>
+        <label for="Mothers Name">
+            Mothers name:
+        </label>
+        <input type="text" placeholder="Enter Mothers name">
+        <br><br>
+        <label for="Parent/Guardian Mobile:">
+            Parent/Guardian Mobile:
+        </label>
+        <input type="text" placeholder="Enter Mobile no.">
+        <br><br>
+        <label for="Parent Occupation">
+            Parent Occupation:
+        </label>
+        <input type="text" placeholder="Enter Occupation">
+        <br><br>
+        </fieldset>
+        </section>
+
+        <!--Skills and Intersets-->
+        <section id="Skills">
+        <fieldset><legend><h2>5. Skills & Interests</h2></legend>
+            <label> Technical Skills:
+            </label>
+            <br>
+            <input type="checkbox" value="HTML">
+            <label for="html">
+                    HTML
+                </label>
+              <br>
+            <input type="checkbox" value="CSS">
+            <label for="css">
+                    CSS
+                </label>   
+                 <br>
+            <input type="checkbox" value="C++">
+            <label for="C++">
+                    C++
+                </label>
+                 <br>
+            <input type="checkbox" value="Python">
+            <label for="Python">
+                    Python
+                </label>
+                 <br>
+            <input type="checkbox" value="JAVA">
+            <label for="java">
+                    JAVA
+                </label>
+                <br><br>
+                <label for="Hobbies">
+                Hobbies:
+           </label>
+           <br>
+           <textarea id="address" rows="5" cols="10" placeholder="Enter Your Hobbies"></textarea>
+           <br>
+        </fieldset>
+        </section>
+
+        <!--Declaration-->
+        <section id="Declaration">
+        <fieldset> <legend><h2>6. Declaration</h2></legend>
+            <p>I hereby declare that all the information provided by me is true and correct to the best of my knowledge.</p>
+            <input type="checkbox" value="Declaration">
+            <label for="declaration">
+                    I agree to the above declaration.
+                </label>
+        </fieldset>
+        <br>
+        <hr>
+        <small>© 2026 Student Registration Form</small>  
+        </form>
+</body>
+</html>
